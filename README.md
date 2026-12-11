@@ -10,3 +10,4 @@ This is my first Git and GitHub project.
 
 ## Purpose
 Learning Git commands and GitHub.
+This project is updated to practice Git Pull command.
