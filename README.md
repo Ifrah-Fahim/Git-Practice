@@ -1,5 +1,6 @@
-# Git Practice Project
+# Git-Practice
 
+## About This Project
 This is my first Git and GitHub project.
 
 ## Technologies Used
